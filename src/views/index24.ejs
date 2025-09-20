@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <h1>Lista de Carros</h1>
+  <a href="/habitacion24/create">Crear nuevo carro</a>
+  <ul>
+  <% carros.forEach(carro => { %>
+    <li>
+      <a href="/habitacion24/<%= carro.id %>"><%= carro.marca %></a>
+    </li>
+  <% }) %>
+</ul>
+
+</body>
+</html>
